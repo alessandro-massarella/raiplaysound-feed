@@ -1,18 +1,8 @@
 {
   "ContentItem-4ca76d2a-28c8-4399-83d3-c24afa3d21ee": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/27704935.mp3",
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/27704935.mp3",
     "date": "2025-11-02T12:14:00.000Z",
-    "resolvedAt": 1795416492345
-  },
-  "ContentItem-7e85ff66-55e5-4dca-a191-049397def381": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30775042.mp3",
-    "date": "2026-11-06T12:16:00.000Z",
-    "resolvedAt": 1796453640751
-  },
-  "ContentItem-34cb5ef2-4633-4b38-ae56-c161c42e3d3d": {
-    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30772274.mp3",
-    "date": "2026-11-06T07:28:00.000Z",
-    "resolvedAt": 1796453640981
+    "resolvedAt": 1796627735571
   },
   "ContentItem-f09ea87d-947f-4de9-8375-258a27880950": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30783241.mp3",
@@ -27,12 +17,12 @@
   "ContentItem-939d8d6f-b98d-4038-bda8-af107f8d6992": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30789458.mp3",
     "date": "2026-11-08T12:08:00.000Z",
-    "resolvedAt": 1795416489204
+    "resolvedAt": 1796627734537
   },
   "ContentItem-f96668e9-7de2-43b3-b4cf-170fae8e22bd": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30788592.mp3",
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30788592.mp3",
     "date": "2026-11-08T09:04:00.000Z",
-    "resolvedAt": 1795416489941
+    "resolvedAt": 1796627734917
   },
   "ContentItem-7e24e6c9-e5d6-45ef-ae31-cf1c25d5e361": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30796861.mp3",
@@ -162,17 +152,17 @@
   "ContentItem-4aaeb6d9-f304-42ca-be8c-3d1159733df0": {
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30904007.mp3",
     "date": "2026-11-22T18:44:00.000Z",
-    "resolvedAt": 1795416486679
+    "resolvedAt": 1796627733040
   },
   "ContentItem-4788602c-19f1-449f-b57a-787f8a84dabf": {
-    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30903986.mp3",
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30903986.mp3",
     "date": "2026-11-22T18:36:00.000Z",
-    "resolvedAt": 1795416487622
+    "resolvedAt": 1796627733318
   },
   "ContentItem-243bf483-37b7-4864-8f68-f04bc2bbf16a": {
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30901446.mp3",
     "date": "2026-11-22T12:08:00.000Z",
-    "resolvedAt": 1795416488383
+    "resolvedAt": 1796627733512
   },
   "ContentItem-00281ae4-5f65-4bba-b75f-7967bfdf368b": {
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/30915052.mp3",
@@ -308,5 +298,15 @@
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31010663.mp3",
     "date": "2026-12-05T07:26:00.000Z",
     "resolvedAt": 1796539321291
+  },
+  "ContentItem-06c4ed45-4e33-4881-bd1c-9c3e3e7640e5": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31018991.mp3",
+    "date": "2026-12-06T12:16:00.000Z",
+    "resolvedAt": 1796627732243
+  },
+  "ContentItem-0f7a3e23-94ca-4059-87e6-505d543142fa": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31017912.mp3",
+    "date": "2026-12-06T09:04:00.000Z",
+    "resolvedAt": 1796627732510
   }
 }
