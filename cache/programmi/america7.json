@@ -195,14 +195,14 @@
     "resolvedAt": 1796539338900
   },
   "ContentItem-3e23e0e1-89bc-4f7a-9118-79001e6f1584": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30599811_256.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30599811_256.mp3",
     "date": "2026-10-17T11:27:00.000Z",
-    "resolvedAt": 1795849444277
+    "resolvedAt": 1797084835192
   },
   "ContentItem-26b9f613-e912-4476-af72-493427752510": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30718483_256.mp3",
     "date": "2026-10-31T13:39:00.000Z",
-    "resolvedAt": 1795849443418
+    "resolvedAt": 1797084834481
   },
   "ContentItem-f87dbcac-d05a-4c24-b5b4-41007842eb5c": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30774974_256.mp3",
@@ -210,9 +210,9 @@
     "resolvedAt": 1796453668454
   },
   "ContentItem-46b1ab7d-952d-4a5b-8373-75b307e76575": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30834131_256.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30834131_256.mp3",
     "date": "2026-11-14T14:26:00.000Z",
-    "resolvedAt": 1795849442564
+    "resolvedAt": 1797084833772
   },
   "ContentItem-7bb0e978-c9dc-4a8b-926f-148f98679d05": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30889712_256.mp3",
@@ -222,11 +222,16 @@
   "ContentItem-873668eb-3951-45f4-9de0-70edcc94f989": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/30946752_256.mp3",
     "date": "2026-11-28T12:54:00.000Z",
-    "resolvedAt": 1795849441760
+    "resolvedAt": 1797084832971
   },
   "ContentItem-f7a3cf89-b681-43b0-a3d6-13e6839755aa": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/31005952_256.mp3",
     "date": "2026-12-05T14:06:00.000Z",
     "resolvedAt": 1796453667472
+  },
+  "ContentItem-173b5c65-f5c7-45ff-ab8b-64d4b072458c": {
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/america7_podcast/31060980_256.mp3",
+    "date": "2026-12-12T13:46:00.000Z",
+    "resolvedAt": 1797084832671
   }
 }
